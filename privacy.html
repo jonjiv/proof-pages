@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof · Privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <a class="app" href="./">Proof</a>
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated November 30, 2026</p>
+  <p class="note">Draft, pending review by Kent State University Communications and Marketing (UCM).</p>
+</header>
+
+<p>Proof is a Mac app for UCM photographers. It helps them cull photos, write captions and keep track of photo assignments. This page explains what Proof does with your information.</p>
+
+<p><strong>In short:</strong> Proof runs on your Mac. There's no Proof server, no account with us, and no analytics or tracking. Your photos never leave your Mac.</p>
+
+<h2>Your photos</h2>
+<ul>
+  <li>Proof reads the photos in the folders you open and shows them on your Mac.</li>
+  <li>It writes ratings, captions, alt text and keywords to XMP sidecar files next to your photos, so Adobe Lightroom Classic can read them. It writes only when you save.</li>
+  <li>Photos are never uploaded anywhere by Proof.</li>
+</ul>
+
+<h2>Airtable</h2>
+<p>When you connect Proof to Airtable, by signing in with Airtable or pasting a personal access token:</p>
+<ul>
+  <li>Proof can see only the bases you grant it access to.</li>
+  <li>It reads photo jobs, buildings, people and keyword options, to show your assignments and suggest captions and locations.</li>
+  <li>It writes to Airtable only when you ask it to, for example when you create a Photo job for a campus event.</li>
+  <li>Your sign-in tokens are kept in your Mac's Keychain. Copies of the jobs and places Proof syncs are kept in Proof's folder on your Mac (<code>~/Library/Application Support/Proof</code>).</li>
+  <li>Proof talks to Airtable directly from your Mac. Nothing passes through a Proof server.</li>
+</ul>
+<p>You can disconnect any time with <em>Disconnect</em> in Proof, which removes the saved sign-in from your Mac. You can also revoke Proof's access in your Airtable account settings.</p>
+
+<h2>On-device AI</h2>
+<ul>
+  <li>Caption, alt text and keyword drafts are written by Apple's on-device model on your Mac. Scene hints come from Apple's Vision framework, also on your Mac.</li>
+  <li>Proof groups similar faces within one shoot to help you caption. That grouping stays in memory and is gone when Proof closes. Proof never identifies people by their faces. Names come only from what you type.</li>
+  <li>Every AI draft needs a person to edit or accept it before Proof writes it to a photo.</li>
+</ul>
+
+<h2>Optional: Polish with Claude</h2>
+<p>This is off unless you add your own Anthropic API key. If you turn it on, Proof sends the text of a caption and its alt text, plus the event and place from your shoot brief, to Anthropic's API for a wording polish. Photos are never sent. Anthropic's own privacy terms apply to that text.</p>
+
+<h2>Other things Proof reads</h2>
+<ul>
+  <li><strong>Kent State events calendar:</strong> Proof downloads the university's public events feed from kent.edu to show upcoming campus events.</li>
+  <li><strong>Your calendar:</strong> only if you allow it, so Pixel, Proof's on-screen assistant, can remind you before a meeting. It's read on your Mac and never sent anywhere.</li>
+  <li><strong>Apple Mail:</strong> only if you turn on email alerts, so Pixel can tell you who a new email is from. It's read on your Mac and never sent anywhere.</li>
+</ul>
+
+<h2>What Proof doesn't do</h2>
+<ul>
+  <li>No analytics, crash reporting, advertising or tracking.</li>
+  <li>No selling or sharing of your information.</li>
+  <li>No Proof accounts, and no data sent to Proof's developers.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If Proof starts handling information differently, this page will be updated and the date above will change.</p>
+
+<h2>Questions</h2>
+<p>Contact the Proof team in Kent State University Communications and Marketing.</p>
+
+<footer>
+  <a href="./">Proof</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+</footer>
+</main>
+</body>
+</html>
